@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Zen Garden Dispensary Menu</title>
+
+  <!-- GSAP Core + Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/DrawSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/MorphSVGPlugin.min.js"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="scene">
+    <!-- Layer 1: Background -->
+    <div id="background"></div>
+
+    <!-- Layer 2: Ambient Effects -->
+    <div id="ambient-overlay"></div>
+    <div id="particles-container"></div>
+
+    <!-- Layer 3: Main Content -->
+    <div id="content-layer">
+      <header id="header">
+        <h1 class="main-title">Premium Selection</h1>
+        <div class="subtitle">Elevate Your Experience</div>
+      </header>
+
+      <!-- Path visualization (for debugging/design, hidden in final) -->
+      <svg id="motion-path-svg" width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+        <path id="product-path" d="M -300,540 C 300,540 600,800 960,800 C 1320,800 1620,540 2220,540" fill="none" stroke="transparent" />
+      </svg>
+
+      <!-- Products Container -->
+      <div id="products-container"></div>
+    </div>
+
+    <!-- Layer 4: Foreground Elements (e.g. blurred leaves in corner) -->
+    <div id="foreground-layer"></div>
+  </div>
+
+  <script src="animation.js"></script>
+</body>
+</html>

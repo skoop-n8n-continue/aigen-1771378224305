@@ -1,0 +1,39 @@
+{
+  "template_id": "zen-river-flow-001",
+  "name": "Zen River Flow",
+  "created_at": "2026-02-18T10:00:00Z",
+  "version": "1.0.0",
+
+  "theme": {
+    "style": "premium_spa",
+    "description": "A calming, high-end dispensary menu with a zen garden aesthetic. Products float gently down a winding river.",
+    "colors": ["#8a9a8c", "#f2e8d9", "#d4af37", "#1a1a1a"],
+    "mood": "calming, luxury, organic, peaceful, medical",
+    "tags": ["zen", "nature", "water", "premium", "calm"]
+  },
+
+  "capabilities": {
+    "products_per_cycle": 4,
+    "cycles_through_all_products": true
+  },
+
+  "animation": {
+    "duration": 18,
+    "fps": 60,
+    "entrance_duration": 3,
+    "exit_duration": 2,
+    "uses_plugins": ["MotionPathPlugin", "SplitText", "CustomEase"]
+  },
+
+  "assets": {
+    "background": "https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Fzen_garden_water_background-1771378284193.png",
+    "overlays": [],
+    "fonts": ["Cormorant Garamond", "Montserrat"]
+  },
+
+  "technical": {
+    "resolution": "1920x1080",
+    "performance": "optimized",
+    "browser_compatibility": "chrome_latest"
+  }
+}
